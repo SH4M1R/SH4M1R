@@ -104,17 +104,8 @@ Intranet con control de accesos por roles, CRUD de empleados, productos y ventas
 
 ## 🌐 Idiomas y competencias
 
-- 🗣️ **Idiomas:** Español (nativo) · Inglés (intermedio)
-- 🤝 **Competencias:** Resolución de problemas · Adaptabilidad · Proactividad · Trabajo bajo presión · Mejora continua · Compromiso
-
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SH4M1R&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SH4M1R&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados"/>
-</p>
+-  **Idiomas:** Español (nativo) · Inglés (intermedio)
+-  **Competencias:** Resolución de problemas · Adaptabilidad · Proactividad · Trabajo bajo presión · Mejora continua · Compromiso
 
 ---
 
