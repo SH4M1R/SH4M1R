@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Juan Pablo Shamir </h1>
+<h1 align="center">Hola, soy Juan Pablo Shamir 👋</h1>
 
 <h3 align="center">Desarrollador Full Stack · Ingeniero de Software</h3>
 
@@ -64,6 +64,21 @@
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
 
+---
+
+## 💼 Experiencia profesional
+
+### Freelance · *Julio 2026 – Actualidad*
+- Desarrollo de sistemas intranet administrativos para negocios.
+- Entrega de funcionalidades de compras y ventas, con emisión de comprobantes electrónicos.
+- Instalación remota y entrega de manuales de funcionalidades del sistema.
+
+### Desarrollador Web · Neon House Led (Ad Honorem) · *Marzo 2026 – Junio 2026*
+- Desarrollé y entregué funcionalidades web según los requerimientos del negocio.
+- Implementé paneles administrativos para la gestión de información de la empresa.
+- Gestioné despliegues y actualizaciones de versiones de servidores en producción.
+
+---
 
 ## 🚀 Proyectos destacados
 
@@ -91,21 +106,19 @@ Desarrollo completo del frontend de un catálogo farmacéutico, con filtros, car
 
 [![Repositorio](https://img.shields.io/badge/Repositorio-Catalogo-181717?style=flat-square&logo=github)](https://github.com/SH4M1R/Catalogo)
 
-### 👗 ModaStyle — Intranet y aplicativo móvil para tienda de ropa
-*Sep. 2025 – Dic. 2025*
+### 🧱 Microservicios Java — Usuarios y Productos
+*Dic. 2026*
 
-Intranet con control de accesos por roles, CRUD de empleados, productos y ventas con generación de boletas, y reportes con gráficos estadísticos. La app móvil incluye registro con validación de usuario por 2FA, carrito de compras, ventas, y permisos de cámara, notificaciones y ubicación.
+Backend con dos microservicios independientes (usuarios y productos) en Java 21 y Spring Boot, con arquitectura por capas, autenticación JWT con control de acceso por roles, validaciones y manejo global de excepciones. API REST lista para probar con Postman.
 
-[![Frontend web](https://img.shields.io/badge/Frontend_web-frontend--fullstack-181717?style=flat-square&logo=github)](https://github.com/SH4M1R/frontend-fullstack)
-[![App móvil](https://img.shields.io/badge/App_móvil-frontend--movil-181717?style=flat-square&logo=github)](https://github.com/SH4M1R/frontend-movil)
-[![Backend](https://img.shields.io/badge/Backend-backend--TiendaRopa-181717?style=flat-square&logo=github)](https://github.com/SH4M1R/backend-TiendaRopa)
+[![Repositorio](https://img.shields.io/badge/Repositorio-Catalogo-181717?style=flat-square&logo=github)](https://github.com/SH4M1R/microservicios-prueba)
 
 ---
 
 ## 🌐 Idiomas y competencias
 
--  **Idiomas:** Español (nativo) · Inglés (intermedio)
--  **Competencias:** Resolución de problemas · Adaptabilidad · Proactividad · Trabajo bajo presión · Mejora continua · Compromiso
+- 🗣️ **Idiomas:** Español (nativo) · Inglés (intermedio)
+- 🤝 **Competencias:** Resolución de problemas · Adaptabilidad · Proactividad · Trabajo bajo presión · Mejora continua · Compromiso
 
 ---
 
@@ -115,4 +128,4 @@ Intranet con control de accesos por roles, CRUD de empleados, productos y ventas
 - 💼 [LinkedIn](https://www.linkedin.com/in/juan-pablo-ino%C3%B1an-00402a329/)
 - 🌐 [Portafolio](https://portafolio-jp.onrender.com/)
 
-<p align="center">⭐ ¡Gracias por visitar mi perfil!</p>
+<p align="center"> ¡Gracias por visitar mi perfil!</p>
