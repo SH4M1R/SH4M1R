@@ -68,12 +68,12 @@
 
 ## 💼 Experiencia profesional
 
-### Freelance · *Julio 2026 – Actualidad*
+### Freelance  (Actualidad)
 - Desarrollo de sistemas intranet administrativos para negocios.
 - Entrega de funcionalidades de compras y ventas, con emisión de comprobantes electrónicos.
 - Instalación remota y entrega de manuales de funcionalidades del sistema.
 
-### Desarrollador Web · Neon House Led (Ad Honorem) · *Marzo 2026 – Junio 2026*
+### Desarrollador Web · Neon House Led (Ad Honorem) 
 - Desarrollé y entregué funcionalidades web según los requerimientos del negocio.
 - Implementé paneles administrativos para la gestión de información de la empresa.
 - Gestioné despliegues y actualizaciones de versiones de servidores en producción.
