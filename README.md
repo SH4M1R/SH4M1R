@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Juan Pablo Shamir 👋</h1>
+<h1 align="center">Hola, soy Juan Pablo Shamir </h1>
 
 <h3 align="center">Desarrollador Full Stack · Ingeniero de Software</h3>
 
@@ -12,12 +12,12 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🚀 Ingeniero de Software y desarrollador full stack con **más de 3 años de experiencia** construyendo aplicaciones web y móviles.
-- ☕ Especializado en **backend con Java y Spring Boot**, y en **frontend con React, Next.js, React Native, Astro y Tailwind CSS**.
-- 🧩 Trabajo con arquitectura de microservicios, APIs RESTful, bases de datos relacionales, sistemas POS e integración de asistentes con IA.
-- 🐳 Despliego aplicaciones con Docker, Render y Vercel.
-- 🌱 Proactivo, responsable y con rapidez para aprender nuevas tecnologías.
-- 📍 Lima, Perú
+-  Ingeniero de Software y desarrollador full stack con **más de 3 años de experiencia** construyendo aplicaciones web y móviles.
+-  Especializado en **backend con Java y Spring Boot**, y en **frontend con React, Next.js, React Native, Astro y Tailwind CSS**.
+-  Trabajo con arquitectura de microservicios, APIs RESTful, bases de datos relacionales, sistemas POS e integración de asistentes con IA.
+-  Despliego aplicaciones con Docker, Render y Vercel.
+-  Proactivo, responsable y con rapidez para aprender nuevas tecnologías.
+-  Lima, Perú
 
 ---
 
@@ -64,21 +64,6 @@
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
 
----
-
-## 💼 Experiencia profesional
-
-### Freelance · *Julio 2026 – Actualidad*
-- Desarrollo de sistemas intranet administrativos para negocios.
-- Entrega de funcionalidades de compras y ventas, con emisión de comprobantes electrónicos.
-- Instalación remota y entrega de manuales de funcionalidades del sistema.
-
-### Desarrollador Web · Neon House Led (Ad Honorem) · *Marzo 2026 – Junio 2026*
-- Desarrollé y entregué funcionalidades web según los requerimientos del negocio.
-- Implementé paneles administrativos para la gestión de información de la empresa.
-- Gestioné despliegues y actualizaciones de versiones de servidores en producción.
-
----
 
 ## 🚀 Proyectos destacados
 
